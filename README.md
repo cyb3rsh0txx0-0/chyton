@@ -3,16 +3,16 @@ Un simple chat cliente-servidor en python usando sockets, Threads y cifrado TLS.
 construido como proyecto de practica y aprendizaje 
 
 
-##¿Que hace ? 
+## ¿Que hace ? 
 -Acepta multiples clientes simultáneamnete4
 -El cliente elige el nickname al conectarse
 -Todo el trafico va cifrado en TLS
 
-##Requisitos
+## Requisitos
 -Python3
 -OpenSSL (para generar los certificados)
 
-##Configuracion
+## Configuracion
 1.Generar el certificado y la clave privada
 -Antes de correr cualquier cosa , genera un certificado automatico :
 
